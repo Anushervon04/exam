@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NFT Marketplace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#2B2B2B] text-white font-sans">
+
+    <header class="flex items-center justify-between px-6 py-4">
+        <div class="flex items-center space-x-2 text-white text-xl font-bold">
+            <img src="./image/Storefront.svg" alt="">
+            <span class="font-mono">NFT Marketplace</span>
+        </div>
+
+
+        <nav class="hidden md:flex space-x-6 items-center">
+            <a href="#" class="text-white font-medium">Marketplace</a>
+            <a href="#" class="text-white font-medium">Rankings</a>
+            <a href="#" class="text-white font-medium">Connect a wallet</a>
+            <button class="bg-[#A259FF] text-white px-4 py-2 rounded-xl font-semibold hover:bg-purple-600">
+                Sign Up
+            </button>
+        </nav>
+
+
+        <div class="md:hidden">
+            <button class="text-white text-2xl">☰</button>
+        </div>
+    </header>
+
+
+    <section class="px-6 md:px-20 py-10">
+        <div class="flex flex-col md:flex-row items-start md:items-center md:justify-between gap-10">
+
+            <div class="w-full md:w-1/2 flex flex-col gap-6">
+
+
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                    Discover<br> Digital Art & <br> Collect NFTs
+                </h1>
+
+
+                <p class="text-gray-300">
+                    NFT marketplace UI created with Anima for Figma. Collect, buy and sell art from more than 20k NFT
+                    artists.
+                </p>
+
+
+                <div class="block md:hidden">
+                    <div class="rounded-2xl overflow-hidden shadow-lg bg-[#3B3B3B]">
+                        <img src="./image/Image Placeholder.svg" alt="Space Walking"
+                            class="w-full h-auto object-cover" />
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg mb-1">Space Walking</h3>
+                            <div class="flex items-center space-x-2 text-sm text-gray-300">
+                                <img src="./image/Avatar.svg" alt="Avatar" class="w-6 h-6 rounded-full" />
+                                <span>Animakid</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <button
+                    class="w-full md:w-auto bg-[#A259FF] hover:bg-[#9333ea] transition-all duration-200 ease-in-out text-white px-6 py-3 rounded-xl font-semibold text-base flex items-center justify-center gap-2 shadow-md hover:shadow-lg active:scale-95">
+                    Get Started
+                </button>
+
+
+                <div class="flex justify-between text-center mt-4">
+                    <div>
+                        <div class="text-xl font-bold">240k+</div>
+                        <div class="text-sm text-gray-400">Total Sale</div>
+                    </div>
+                    <div>
+                        <div class="text-xl font-bold">100k+</div>
+                        <div class="text-sm text-gray-400">Auctions</div>
+                    </div>
+                    <div>
+                        <div class="text-xl font-bold">240k+</div>
+                        <div class="text-sm text-gray-400">Artists</div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="hidden md:block w-full md:w-1/2">
+                <div class="rounded-2xl overflow-hidden shadow-lg bg-[#3B3B3B]">
+                    <img src="./image/Image Placeholder.svg" alt="Space Walking" class="w-full h-auto object-cover" />
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-1">Space Walking</h3>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300">
+                            <img src="./image/Avatar.svg" alt="Avatar" class="w-6 h-6 rounded-full" />
+                            <span>Animakid</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="px-6 md:px-20 py-12 bg-[#2B2B2B] text-white">
+
+        <div class="mb-8">
+            <h2 class="text-3xl md:text-4xl font-semibold">Trending Collection</h2>
+            <p class="text-gray-400 mt-2">Checkout our weekly updated trending collection.</p>
+        </div>
+
+
+        <div class="flex flex-col md:flex-row gap-6 overflow-x-auto md:overflow-visible">
+
+            <div class="  rounded-2xl p-4 w-full md:w-[320px] flex-shrink-0">
+                <img src="./image/Primary Photo Placeholder.svg" alt="DSGN Animals"
+                    class="w-full h-[280px] object-cover rounded-xl mb-4" />
+                <div class="flex gap-2 mb-4">
+                    <img src="./image/Secondary Photo Placeholder (1).svg"
+                        class="w-1/3 h-[80px] object-cover rounded-lg" />
+                    <img src="./image/Secondary Photo Placeholder.svg" class="w-1/3 h-[80px] object-cover rounded-lg" />
+                    <div
+                        class="w-1/3 h-[80px] bg-[#A259FF] rounded-[15px] flex items-center justify-center text-white font-semibold text-sm">
+                        1025+
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg">DSGN Animals</h3>
+                    <div class="text-sm flex items-center gap-2 text-gray-400 mt-1">
+                        <img src="./image/Avatar (2).svg" class="w-6 h-6 rounded-full" alt="MrFox" />
+                        MrFox
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="hidden md:block   rounded-2xl p-4 w-full md:w-[320px] flex-shrink-0">
+                <img src="./image/Primary Photo Placeholder (1).svg" alt="Magic Mushrooms"
+                    class="w-full h-[280px] object-cover rounded-xl mb-4" />
+                <div class="flex gap-2 mb-4">
+                    <img src="./image/Secondary Photo Placeholder (4).svg"
+                        class="w-1/3 h-[80px] object-cover rounded-lg" />
+                    <img src="./image/Secondary Photo Placeholder (3).svg"
+                        class="w-1/3 h-[80px] object-cover rounded-lg" />
+                    <div
+                        class="w-1/3 h-[80px] bg-[#A259FF] rounded-[15px] flex items-center justify-center text-white font-semibold text-sm">
+                        1025+
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg">Magic Mushrooms</h3>
+                    <div class="text-sm flex items-center gap-2 text-gray-400 mt-1">
+                        <img src="./image/Avatar (3).svg" class="w-6 h-6 rounded-full" alt="Shroomie" />
+                        Shroomie
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="hidden md:block rounded-2xl p-4 w-full md:w-[320px] flex-shrink-0">
+                <img src="./image/Primary Photo Placeholder (3).svg" alt="Disco Machines"
+                    class="w-full h-[280px] object-cover rounded-xl mb-4" />
+                <div class="flex gap-2 mb-4">
+                    <img src="./image/Secondary Photo Placeholder (6).svg"
+                        class="w-1/3 h-[80px] object-cover rounded-lg" />
+                    <img src="./image/Secondary Photo Placeholder (6).svg"
+                        class="w-1/3 h-[80px] object-cover rounded-lg" />
+                    <div
+                        class="w-1/3 h-[80px] bg-[#A259FF] rounded-[15px] flex items-center justify-center text-white font-semibold text-sm">
+                        1025+
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg">Disco Machines</h3>
+                    <div class="text-sm flex items-center gap-2 text-gray-400 mt-1">
+                        <img src="./image/Avatar (3).svg" class="w-6 h-6 rounded-full" alt="BeKind2Robots" />
+                        BeKind2Robots
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="max-w-7xl w-full mx-auto px-4">
+        <div class="w-full flex justify-between items-center mb-8 p-8">
+            <div>
+                <h2 class="text-3xl font-semibold mb-6">Top Creators</h2>
+                <p class="text-gray-400 mb-8">Checkout Top Rated Creators On The NFT Marketplace</p>
+            </div>
+            <div class="mt-8 hidden md:block">
+                <button class="bg-purple-700 hover:bg-purple-800 px-6 py-3 rounded-lg text-white font-semibold text-lg">
+                    👑 View Rankings
+                </button>
+            </div>
+        </div>
+
+
+
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+            <div
+                class="bg-gray-800 rounded-xl p-6 flex flex-row sm:flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-0 sm:mb-4 mr-4 sm:mr-0"
+                    src="./image/Artist Avatar.svg" alt="Keepitreal" />
+                <div>
+                    <h3 class="text-lg font-semibold">Keepitreal</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 34.53 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="bg-gray-800 rounded-xl p-6 flex flex-row sm:flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-0 sm:mb-4 mr-4 sm:mr-0"
+                    src="./image/Artist Avatar (1).svg" alt="DigiLab" />
+                <div>
+                    <h3 class="text-lg font-semibold">DigiLab</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 32.13 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="bg-gray-800 rounded-xl p-6 flex flex-row sm:flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-0 sm:mb-4 mr-4 sm:mr-0"
+                    src="./image/Artist Avatar (2).svg" alt="GravityOne" />
+                <div>
+                    <h3 class="text-lg font-semibold">GravityOne</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 28.93 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="bg-gray-800 rounded-xl p-6 flex flex-row sm:flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-0 sm:mb-4 mr-4 sm:mr-0"
+                    src="./image/Artist Avatar (3).svg" alt="Juanie" />
+                <div>
+                    <h3 class="text-lg font-semibold">Juanie</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 25.30 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="bg-gray-800 rounded-xl p-6 flex flex-row sm:flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-0 sm:mb-4 mr-4 sm:mr-0"
+                    src="./image/Artist Avatar (4).svg" alt="BlueWhale" />
+                <div>
+                    <h3 class="text-lg font-semibold">BlueWhale</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 22.22 ETH</p>
+                </div>
+            </div>
+
+
+            <div
+                class="hidden sm:flex bg-gray-800 rounded-xl p-6 flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-4" src="./image/Artist Avatar (5).svg"
+                    alt="Mr Fox" />
+                <div>
+                    <h3 class="text-lg font-semibold">Mr Fox</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 19.28 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="hidden sm:flex bg-gray-800 rounded-xl p-6 flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-4" src="./image/Avatar (3).svg" alt="Shroomie" />
+                <div>
+                    <h3 class="text-lg font-semibold">Shroomie</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 15.30 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="hidden sm:flex bg-gray-800 rounded-xl p-6 flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-4" src="./image/Artist Avatar (7).svg"
+                    alt="Robotica" />
+                <div>
+                    <h3 class="text-lg font-semibold">Robotica</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 13.50 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="hidden sm:flex bg-gray-800 rounded-xl p-6 flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-4" src="./image/Artist Avatar (8).svg"
+                    alt="RustyRobot" />
+                <div>
+                    <h3 class="text-lg font-semibold">RustyRobot</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 12.00 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="hidden sm:flex bg-gray-800 rounded-xl p-6 flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-4" src="./image/Artist Avatar (9).svg"
+                    alt="Animakid" />
+                <div>
+                    <h3 class="text-lg font-semibold">Animakid</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 10.25 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="hidden sm:flex bg-gray-800 rounded-xl p-6 flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-4" src="./image/Artist Avatar (10).svg"
+                    alt="Dotgk" />
+                <div>
+                    <h3 class="text-lg font-semibold">Dotgk</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 8.90 ETH</p>
+                </div>
+            </div>
+
+            <div
+                class="hidden sm:flex bg-gray-800 rounded-xl p-6 flex-col items-center text-center hover:bg-gray-700 transition">
+                <img class="w-20 h-20 rounded-full object-cover mb-4" src="./image/Artist Avatar (11).svg"
+                    alt="Ghibller" />
+                <div>
+                    <h3 class="text-lg font-semibold">Ghibller</h3>
+                    <p class="text-gray-400 mt-1">Total Sales: 5.43 ETH</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 flex sm:hidden justify-center w-full">
+            <button class="bg-purple-700 hover:bg-purple-800 px-6 py-3 rounded-lg text-white font-semibold text-lg">
+                👑 View Rankings
+            </button>
+        </div>
+
+    </section>
+
+
+
+    <section class="bg-gray-900 text-white py-10 px-6">
+        <h2 class="text-2xl font-semibold mb-6">Browse Categories</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+
+            <div class="rounded-xl p-4 relative overflow-hidden">
+                <img src="./image/Photo & Icon.svg" alt="">
+                <div class="relative z-10 flex flex-col items-center">
+                    <span class="font-medium">Art</span>
+                </div>
+            </div>
+
+            <div class="rounded-xl p-4 relative overflow-hidden">
+                <div
+                    class="absolute inset-0 opacity-30 bg-[url('/path/to/collectibles.jpg')] bg-cover bg-center blur-sm">
+                </div>
+                <div class="relative z-10 flex flex-col items-center">
+                    <img src="./image/Photo & Icon (1).svg" alt="">
+                    <span class="font-medium">Collectibles</span>
+                </div>
+            </div>
+
+            <div class="rounded-xl p-4 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-30 bg-[url('/path/to/music.jpg')] bg-cover bg-center blur-sm">
+                </div>
+                <div class="relative z-10 flex flex-col items-center">
+                    <img src="./image/Photo & Icon (2).svg" alt="">
+                    <span class="font-medium">Music</span>
+                </div>
+            </div>
+
+            <div class="rounded-xl p-4 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-30 bg-[url('/path/to/photo.jpg')] bg-cover bg-center blur-sm">
+                </div>
+                <div class="relative z-10 flex flex-col items-center">
+                    <img src="./image/Photo & Icon (3).svg" alt="">
+                    <span class="font-medium">Photography</span>
+                </div>
+            </div>
+
+            <div class="rounded-xl p-4 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-30 bg-[url('/path/to/video.jpg')] bg-cover bg-center blur-sm">
+                </div>
+                <div class="relative z-10 flex flex-col items-center">
+                    <img src="./image/Photo & Icon (4).svg" alt="">
+                    <span class="font-medium">Video</span>
+                </div>
+            </div>
+
+            <div class="rounded-xl p-4 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-30 bg-[url('/path/to/utility.jpg')] bg-cover bg-center blur-sm">
+                </div>
+                <div class="relative z-10 flex flex-col items-center">
+                    <img src="./image/Photo & Icon (5).svg" alt="">
+                    <span class="font-medium">Utility</span>
+                </div>
+            </div>
+
+            <div class="rounded-xl p-4 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-30 bg-[url('/path/to/sport.jpg')] bg-cover bg-center blur-sm">
+                </div>
+                <div class="relative z-10 flex flex-col items-center">
+                    <img src="./image/Photo & Icon (6).svg" alt="">
+                    <span class="font-medium">Sport</span>
+                </div>
+            </div>
+
+
+            <div class=" rounded-xl p-4 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-30 bg-[url('/path/to/virtual.jpg')] bg-cover bg-center blur-sm">
+                </div>
+                <div class="relative z-10 flex flex-col items-center">
+                    <img src="./image/Photo & Icon (7).svg" alt="">
+                    <span class="font-medium">Virtual Worlds</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-gray-900 text-white py-16 px-4 text-center">
+        <h2 class="text-4xl font-bold mb-2">How It Works</h2>
+        <p class="text-gray-400 mb-12">Find Out How To Get Started</p>
+
+        <div class="flex flex-col md:flex-row justify-center items-stretch gap-8 max-w-6xl mx-auto">
+
+            <div class="bg-gray-800 rounded-xl p-8 flex-1">
+                <img src="./image/Icon.svg" alt="Setup Wallet" class="w-50 h-50 mx-auto mb-6">
+                <h3 class="text-xl font-semibold mb-2">Setup Your Wallet</h3>
+                <p class="text-gray-300 text-sm">
+                    Get up your wallet of choice. Connect it to the marketplace by clicking the wallet icon in the top
+                    right corner.
+                </p>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl p-8 flex-1">
+                <img src="./image/Icon (1).svg" alt="Create Collection" class="w-50 h-50 mx-auto mb-6">
+                <h3 class="text-xl font-semibold mb-2">Create Collection</h3>
+                <p class="text-gray-300 text-sm">
+                    Upload your work and setup your collection. Add a description, social links and floor price.
+                </p>
+            </div>
+
+
+            <div class="bg-gray-800 rounded-xl p-8 flex-1">
+                <img src="./image/Icon (2).svg" alt="Start Earning" class="w-50 h-50 mx-auto mb-6">
+                <h3 class="text-xl font-semibold mb-2">Start Earning</h3>
+                <p class="text-gray-300 text-sm">
+                    Choose between auctions and fixed-price listings. Start earning by selling your NFTs or trading
+                    others.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-900 py-16 px-4">
+        <div class=" mx-auto bg-gray-800 rounded-xl p-6 md:p-10 flex flex-col md:flex-row items-center gap-8">
+
+
+            <div class="w-full md:w-1/2">
+                <img src="./image/Photo.svg" alt="Astronaut reading newspaper" class="rounded-lg w-full" />
+            </div>
+
+
+            <div class="w-full md:w-1/2 text-white text-center md:text-left">
+                <h2 class="text-2xl font-bold mb-2">Join Our Weekly Digest</h2>
+                <p class="text-gray-400 mb-4">
+                    Get Exclusive Promotions &amp; Updates<br class="hidden md:block" />
+                    Straight To Your Inbox.
+                </p>
+
+                <form class="flex flex-col sm:flex-row items-center max-w-md mx-auto"
+                    onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+
+                    <input type="email" placeholder="Enter your email here"
+                        class="w-full sm:flex-1 px-4 py-2 rounded-tl-[10px] rounded-bl-[10px] rounded-tr-[15px] rounded-br-[15px] text-gray-900 focus:outline-none border border-gray-300 mb-6"
+                        required />
+
+                    <button type="submit"
+                        class="w-full sm:w-auto bg-purple-600 hover:bg-purple-700 text-white px-5 py-2 rounded-tr-[15px] rounded-br-[15px] rounded-tl-[10px] rounded-bl-[10px] flex items-center gap-2 transition duration-200 mb-6">
+                        💼 Subscribe
+                    </button>
+                </form>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-gray-900 py-8 px-6 text-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-8">
+
+            <div class="flex-1">
+                <div class="flex items-center mb-4 gap-2 font-mono font-bold text-lg">
+                    <img src="./image/Storefront.svg" alt="">
+                    NFT Marketplace
+                </div>
+                <p class="text-gray-400 mb-4 text-sm max-w-xs">
+                    NFT marketplace UI created with Anima for Figma.
+                </p>
+                <p class="text-gray-400 text-sm mb-4">Join our community</p>
+                <div class="flex space-x-4 text-gray-400">
+                    <img src="./image/DiscordLogo.svg" alt="">
+                    <img src="./image/YoutubeLogo.svg" alt="">
+                    <img src="./image/TwitterLogo.svg" alt="">
+                    <img src="./image/InstagramLogo.svg" alt="">
+                </div>
+            </div>
+
+
+            <div class="flex-1 text-gray-300">
+                <h3 class="font-mono font-bold mb-4">Explore</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white">Marketplace</a></li>
+                    <li><a href="#" class="hover:text-white">Rankings</a></li>
+                    <li><a href="#" class="hover:text-white">Connect a wallet</a></li>
+                </ul>
+            </div>
+
+
+            <div class="flex-1">
+                <h3 class="font-mono font-bold mb-4">Join Our Weekly Digest</h3>
+                <p class="text-gray-400 mb-4 text-sm">Get exclusive promotions & updates straight to your inbox.</p>
+                <form class="flex flex-col sm:flex-row items-center max-w-md mx-auto"
+                    onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+
+                    <input type="email" placeholder="Enter your email here"
+                        class="w-full sm:flex-1 px-4 py-2 rounded-tl-[10px] rounded-bl-[10px] rounded-tr-[15px] rounded-br-[15px] text-gray-900 focus:outline-none border border-gray-300 mb-6"
+                        required />
+
+                    <button type="submit"
+                        class="w-full sm:w-auto bg-purple-600 hover:bg-purple-700 text-white px-5 py-2 rounded-tr-[15px] rounded-br-[15px] rounded-tl-[10px] rounded-bl-[10px] flex items-center gap-2 mb-6 transition duration-200">
+                        💼 Subscribe
+                    </button>
+                </form>
+
+
+            </div>
+        </div>
+
+        <hr class="border-gray-700 my-6" />
+
+        <p class="text-gray-500 text-center text-xs">
+            &copy; NFT Market. Use this template freely.
+        </p>
+    </footer>
+
+
+
+</body>
+
+</html>
